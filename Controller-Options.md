@@ -1,5 +1,3 @@
-# Controller Options
-
 You may pass in the following options to the controller:
 
 | Name | Description | Default Value|
