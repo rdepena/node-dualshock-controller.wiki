@@ -1,4 +1,4 @@
-based on the following [Guide](http://www.raspians.com/Knowledgebase/ps3-dualshock-controller-install-on-the-raspberry-pi/) but I made some finds/discoveries that I have documented.
+Based on the following [Guide](http://www.raspians.com/Knowledgebase/ps3-dualshock-controller-install-on-the-raspberry-pi/) but I made some finds/discoveries that I have documented.
 
 I followed these steps in both raspbian 3.10.25 and Linux Mint 3.8.0-19-generic
 
