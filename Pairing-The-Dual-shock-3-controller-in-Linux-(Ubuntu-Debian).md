@@ -11,8 +11,6 @@ I followed these steps in both raspbian 3.10.25 and Linux Mint 3.8.0-19-generic
 * libusb-dev
 * libbluetooth-dev
 * joystick
-* pyqt4-dev-tools
-
 
 > sudo apt-get install bluez-utils bluez-compat bluez-hcidump checkinstall libusb-dev libbluetooth-dev joystick pyqt4-dev-tools
 
