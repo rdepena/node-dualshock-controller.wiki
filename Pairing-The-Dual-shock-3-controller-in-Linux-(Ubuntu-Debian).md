@@ -26,9 +26,11 @@ will allow you to finish the pairing, you can use a PPA but I would not recommen
 
 ### Install from source
 
-> git clone https://github.com/RetroPie/sixad.git
+> wget http://sourceforge.net/projects/qtsixa/files/QtSixA%201.5.1/QtSixA-1.5.1-src.tar.gz
 
-> cd sixad
+> tar xfvz QtSixA-1.5.1-src.tar.gz
+
+> cd QtSixA-1.5.1/sixad
 
 > make
 
