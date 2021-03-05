@@ -17,9 +17,7 @@ I followed these steps in both raspbian 3.10.25 and Linux Mint 3.8.0-19-generic
 ## sixpair tool
 you will need sixpair to initiate the pairing with the controller, unfortunately it is not available using the package manager so we will need to download and build it:
 
-> git clone https://github.com/solidfox/Sixpair.git
-
-> cd Sixpair
+> wget http://www.pabr.org/sixlinux/sixpair.c
 
 > gcc -o sixpair sixpair.c -lusb
 
